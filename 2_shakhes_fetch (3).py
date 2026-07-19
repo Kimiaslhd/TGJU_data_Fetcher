@@ -2,10 +2,10 @@ import pyodbc
 import requests
 import time
 
-SERVER = '192.168.1.131'
-DATABASE = 'LotusibBI'
-USERNAME = 'k.salehi'
-PASSWORD = 'k.salehi'
+SERVER = ...
+DATABASE =...
+USERNAME = ...
+PASSWORD = ...
 API_URL = 'https://call2.tgju.org/ajax.json'
 
 def fetch_and_save():
